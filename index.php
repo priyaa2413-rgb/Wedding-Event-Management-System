@@ -1,0 +1,32 @@
+<?php
+session_start();
+?>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wedding Event Management System</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            text-align: center;
+        }
+        .container{
+            width: 50%;
+            margin: 100px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        h1{
+            color: #b30059;
+        }
+        a{
+            display: inline-block;
+            margin: 15px;
+            padding: 10px 20px;
+            background: #b30059;
+            color: white;
+            text-decoration: none;
+            border-radius: 5
